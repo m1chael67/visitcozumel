@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit Cozumel Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <div class="brand">Visit Cozumel Admin</div>
+        <div id="status" class="status">Loading…</div>
+      </div>
+      <div class="actions">
+        <a class="btn secondary" href="index.html" target="_blank">View site</a>
+        <button class="btn secondary" id="newPage">New page</button>
+        <button class="btn ok" id="saveLocal">Save draft</button>
+        <button class="btn" id="exportJson">Export JSON</button>
+        <label class="btn secondary">Import JSON<input id="importFile" type="file" accept="application/json" hidden></label>
+        <button class="btn" id="publish">Publish to Apps Script</button>
+        <button class="btn warn" id="resetDraft">Reset</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <aside class="panel">
+      <div class="panel-head"><h3>Pages</h3></div>
+      <div id="pageList" class="page-list"></div>
+    </aside>
+    <section class="main">
+      <div class="panel"><div class="panel-body"><div id="tabs" class="tabs"></div></div></div>
+      <div id="editor"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="assets/js/config.example.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-08-02",
+  "settings": {
+    "siteName": "Visit Cozumel",
+    "domainIdea": "visitcozumel.com",
+    "tagline": "The island guide for reefs, beaches, culture, food, cruise days, and longer stays.",
+    "heroEyebrow": "Cozumel, Quintana Roo, Mexico",
+    "heroTitle": "Clear water, Maya roots, reef adventures, and island pace.",
+    "heroText": "Plan a simple cruise day, a dive trip, a family beach week, or a slower local food-and-culture escape with a guide built to grow into a full tourism portal.",
+    "primaryCtaLabel": "Start planning",
+    "primaryCtaHref": "#/itineraries",
+    "secondaryCtaLabel": "Explore the island",
+    "secondaryCtaHref": "#/things-to-do",
+    "accent": "#00a6b4",
+    "dark": "#06323a",
+    "sand": "#f6efd9",
+    "contactEmail": "hello@visitcozumel.example",
+    "socialLinks": [
+      {"label": "Instagram", "href": "#"},
+      {"label": "Facebook", "href": "#"},
+      {"label": "TikTok", "href": "#"}
+    ],
+    "alerts": [
+      "Draft content: verify hours, prices, and operator details before launch.",
+      "Use reef-safe behavior: do not touch coral or wildlife, and follow protected-area rules."
+    ]
+  },
+  "quickFacts": [
+    {"label": "Main town", "value": "San Miguel de Cozumel"},
+    {"label": "Known for", "value": "Reefs, diving, snorkeling, beaches, cruise calls"},
+    {"label": "Common arrival", "value": "Fly to Cozumel or ferry from Playa del Carmen"},
+    {"label": "Best fit", "value": "Divers, families, cruise visitors, couples, food lovers"}
+  ],
+  "categories": [
+    {"id": "plan", "name": "Plan", "description": "First-timer essentials, itineraries, ferries, cruise info, and trip basics."},
+    {"id": "nature", "name": "Nature", "description": "Reefs, parks, beaches, wildlife, and responsible travel."},
+    {"id": "culture", "name": "Culture", "description": "Maya history, San Miguel, events, shopping, and local traditions."},
+    {"id": "food", "name": "Food", "description": "Taquerias, seafood, Yucatecan flavors, beach bars, and cafes."},
+    {"id": "stay", "name": "Stay", "description": "Hotels, neighborhoods, longer trips, weddings, and remote work."}
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "slug": "home",
+      "title": "Visit Cozumel",
+      "navTitle": "Home",
+      "category": "plan",
+      "summary": "A complete destination guide for Cozumel.",
+      "published": true,
+      "featured": false,
+      "showInNav": true,
+      "navOrder": 1,
+      "heroImage": "",
+      "seoTitle": "Visit Cozumel | Island Travel Guide",
+      "seoDescription": "Plan a Cozumel trip with guides to reefs, beaches, Mayan culture, food, cruise days, ferries, and responsible travel.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "A guide built for travelers and easy for admins to grow."},
+        {"type": "paragraph", "text": "This starter site is written like a destination portal. Every section can be edited later from the admin page: page titles, slugs, navigation, paragraphs, galleries, cards, calls-to-action, background images, source notes, and links."},
+        {"type": "cards", "title": "Popular trip paths", "cards": [
+          {"title": "One cruise day", "text": "Pick one main activity, keep transportation simple, and leave buffer time for your ship.", "href": "#/cruise-day"},
+          {"title": "Dive and snorkel", "text": "Use authorized operators, respect park rules, and plan reef days around weather and skill level.", "href": "#/reefs-diving"},
+          {"title": "Slow island week", "text": "Mix beach clubs, San Miguel food, Punta Sur, San Gervasio, and a quiet east-coast drive.", "href": "#/itineraries"}
+        ]},
+        {"type": "callout", "title": "Owner note", "text": "Before buying a domain, check visitcozumel.com and close variations. Avoid using government branding or copying VisitMexico’s identity. Make this an independent guide with its own look."}
+      ]
+    },
+    {
+      "id": "things-to-do",
+      "slug": "things-to-do",
+      "title": "Things to Do in Cozumel",
+      "navTitle": "Things to Do",
+      "category": "plan",
+      "summary": "The island’s core attractions: reefs, parks, beaches, food, ruins, shopping, and day trips.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 2,
+      "heroImage": "",
+      "seoTitle": "Things to Do in Cozumel",
+      "seoDescription": "Explore Cozumel beaches, reefs, snorkeling, diving, Punta Sur, San Gervasio, San Miguel, beach clubs, food, and cruise excursions.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Start with the island’s big four."},
+        {"type": "cards", "title": "Top reasons people come", "cards": [
+          {"title": "Reefs and water", "text": "Cozumel Reefs National Park, Chankanaab, El Cielo-style sandbar trips, snorkeling, scuba, and glassy Caribbean water.", "href": "#/reefs-diving"},
+          {"title": "Punta Sur", "text": "A southern eco park with beach time, lagoon views, wildlife watching, and the lighthouse viewpoint.", "href": "#/beaches-parks"},
+          {"title": "San Gervasio", "text": "The island’s main archaeological site and one of the best ways to add history to a beach trip.", "href": "#/mayan-culture"},
+          {"title": "San Miguel", "text": "Walkable waterfront, ferry area, restaurants, market streets, shopping, murals, and sunset views.", "href": "#/food-drink"}
+        ]},
+        {"type": "checklist", "title": "Match the day to the traveler", "items": ["Families: beach club + easy snorkeling + short downtown stop", "Divers: book with a reputable operator and leave your first/last flight-day timing safe", "Cruise visitors: choose one big activity instead of trying to circle the island", "Couples: sunset dinner, low-pressure beach day, and a slower east-coast drive", "Culture travelers: San Gervasio, municipal market, local food, and artisan shopping"]}
+      ]
+    },
+    {
+      "id": "reefs-diving",
+      "slug": "reefs-diving",
+      "title": "Reefs, Diving & Snorkeling",
+      "navTitle": "Reefs",
+      "category": "nature",
+      "summary": "Cozumel is famous for reef walls, drift diving, snorkeling routes, and protected marine life.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 3,
+      "heroImage": "",
+      "seoTitle": "Cozumel Reefs, Diving and Snorkeling Guide",
+      "seoDescription": "Plan reef-safe diving and snorkeling in Cozumel with tips for marine park rules, operators, Chankanaab, El Cielo-style trips, and conditions.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Why Cozumel is a reef destination."},
+        {"type": "paragraph", "text": "The island sits beside the Mesoamerican Reef system and is known for clear water, coral formations, drift dives, reef walls, turtles, rays, and fish life. The southern marine park is the backbone of the island’s tourism brand, so this page should be treated as one of the highest-value pages for SEO."},
+        {"type": "cards", "title": "Water experiences", "cards": [
+          {"title": "Certified scuba", "text": "Best for visitors who want reef walls, drift diving, and multiple-tank boat days. Add operator listings later."},
+          {"title": "Snorkel boat tours", "text": "Good for families and cruise visitors. Keep the copy focused on safe guides, reef rules, and realistic timing."},
+          {"title": "Beach-entry snorkeling", "text": "Promote calm-water spots and beach clubs with clear safety notes. Add map cards as the site grows."},
+          {"title": "Conservation", "text": "Make protected-area behavior a visible part of the brand instead of burying it at the bottom."}
+        ]},
+        {"type": "callout", "title": "Protected-area reminders", "text": "Keep distance from reefs, do not touch coral or marine life, do not feed wildlife, avoid anchoring, and use authorized providers where required."},
+        {"type": "faq", "title": "Reef FAQ", "items": [
+          {"q": "Do I need to be certified to enjoy the reefs?", "a": "No. Certified diving is only one option. Snorkel tours, beach-entry snorkeling, glass-bottom boats, and beginner-friendly experiences can work for non-divers."},
+          {"q": "Should I book in advance?", "a": "For cruise days, holidays, winter high season, and specialty dive trips, booking ahead is safer. Leave time for ferry, taxi, weather, and port timing."},
+          {"q": "Can I use sunscreen?", "a": "Protected areas may restrict sunscreen. Build this site to tell visitors to check current rules and use sun shirts, hats, and shade instead of relying only on products."}
+        ]}
+      ]
+    },
+    {
+      "id": "beaches-parks",
+      "slug": "beaches-parks",
+      "title": "Beaches & Parks",
+      "navTitle": "Beaches",
+      "category": "nature",
+      "summary": "From beach clubs and calm west-side swimming to Punta Sur and wilder east-coast scenery.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 4,
+      "heroImage": "",
+      "seoTitle": "Cozumel Beaches and Parks",
+      "seoDescription": "Find Cozumel beach clubs, calm swimming spots, Punta Sur Eco Beach Park, Chankanaab, east coast scenery, and family-friendly beach days.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Two very different beach personalities."},
+        {"type": "paragraph", "text": "The west side is usually the easier visitor side: calmer water, beach clubs, cruise access, sunsets, taxis, snorkeling operators, and more services. The east side feels wilder and more open, with wave energy, scenery, beach bars, and fewer services. The site should clearly separate these experiences so visitors do not assume every beach is swimmable in the same way."},
+        {"type": "cards", "title": "Park and beach page templates to add", "cards": [
+          {"title": "Punta Sur Eco Beach Park", "text": "Lighthouse, lagoon, crocodile viewing areas, beaches, birds, and a full southern-island stop."},
+          {"title": "Chankanaab", "text": "A structured park experience with snorkeling, beach amenities, and family-friendly add-ons."},
+          {"title": "West-side beach clubs", "text": "Create individual listing pages with hours, prices, menus, amenities, accessibility, and map links."},
+          {"title": "East coast stops", "text": "Create scenic-drive listings with safety notes, road timing, and swimming warnings where needed."}
+        ]},
+        {"type": "checklist", "title": "What every beach listing should include", "items": ["Current entrance fee or minimum spend", "Hours and holiday notes", "Taxi/parking info", "Food and drink availability", "Snorkeling/swimming conditions", "Kid friendliness", "Bathrooms/showers", "Accessibility notes", "Map link", "Last verified date"]}
+      ]
+    },
+    {
+      "id": "mayan-culture",
+      "slug": "mayan-culture",
+      "title": "Maya History, San Miguel & Culture",
+      "navTitle": "Culture",
+      "category": "culture",
+      "summary": "San Gervasio, local festivals, island identity, artisan shopping, churches, museums, and San Miguel streets.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 5,
+      "heroImage": "",
+      "seoTitle": "Cozumel Culture and Mayan History",
+      "seoDescription": "Learn about San Gervasio, San Miguel de Cozumel, island festivals, Maya heritage, artisans, museums, and cultural stops in Cozumel.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Cozumel is more than a beach stop."},
+        {"type": "paragraph", "text": "Cozumel has long-standing Maya significance, a real local town in San Miguel, annual festivals, market life, and a local food culture that deserves more space than most cruise-day guides give it."},
+        {"type": "cards", "title": "Culture pages to build out", "cards": [
+          {"title": "San Gervasio archaeological site", "text": "Create a dedicated guide with hours, fees, what to expect, shade/water tips, transportation, and historical context."},
+          {"title": "San Miguel walking guide", "text": "Waterfront, ferry area, market streets, murals, churches, plaza, local restaurants, and sunset stops."},
+          {"title": "Cozumel Carnival", "text": "Annual festival coverage can become a major recurring SEO page with dates, parade route, photos, and hotel tips."},
+          {"title": "Shopping and artisans", "text": "Separate authentic local finds from generic souvenir rows; add business listings later."}
+        ]},
+        {"type": "callout", "title": "Editorial angle", "text": "Make the culture content practical, not school-book boring: what to see, how long to spend, what to pair it with, what to skip if short on time, and what to verify before going."}
+      ]
+    },
+    {
+      "id": "food-drink",
+      "slug": "food-drink",
+      "title": "Food & Drink",
+      "navTitle": "Food",
+      "category": "food",
+      "summary": "Cozumel’s food scene ranges from street tacos and bakeries to Yucatecan dishes, seafood, beach bars, and sunset restaurants.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 6,
+      "heroImage": "",
+      "seoTitle": "Cozumel Food and Drink Guide",
+      "seoDescription": "Find Cozumel restaurants, taquerias, seafood, Yucatecan dishes, cafes, beach bars, craft beer, and sunset dining ideas.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Build this into a real local directory."},
+        {"type": "paragraph", "text": "Food content is where the site can feel alive. Start broad, then add individual restaurant profiles with photos, menus, map links, tags, neighborhood, price range, best-for notes, and last-verified dates."},
+        {"type": "cards", "title": "Useful food categories", "cards": [
+          {"title": "Breakfast and coffee", "text": "Great for longer-stay visitors and remote workers."},
+          {"title": "Tacos and casual lunch", "text": "Easy SEO win: best tacos, local lunch spots, budget meals, near ferry, near cruise piers."},
+          {"title": "Yucatecan and seafood", "text": "Use dishes like cochinita pibil, pescado tikin xic/tikin chik style preparations, ceviche, aguachile, and lionfish where appropriate."},
+          {"title": "Sunset drinks", "text": "West-side beach bars and patios are perfect for visitor-friendly itineraries."}
+        ]},
+        {"type": "faq", "title": "Food FAQ", "items": [
+          {"q": "Should cruise visitors eat downtown?", "a": "Yes, if timing allows. Downtown San Miguel is a good way to experience more than a packaged beach day, but visitors should keep taxi and ship timing in mind."},
+          {"q": "Should every restaurant be listed?", "a": "No. Use a controlled directory with filters and clear categories. Quality beats dumping every business onto one page."}
+        ]}
+      ]
+    },
+    {
+      "id": "cruise-day",
+      "slug": "cruise-day",
+      "title": "Cozumel Cruise Day Guide",
+      "navTitle": "Cruise Day",
+      "category": "plan",
+      "summary": "How to plan a port day without overpacking the schedule.",
+      "published": true,
+      "featured": true,
+      "showInNav": true,
+      "navOrder": 7,
+      "heroImage": "",
+      "seoTitle": "Cozumel Cruise Port Day Guide",
+      "seoDescription": "Plan a Cozumel cruise port day with piers, taxis, excursions, beaches, snorkeling, timing, and simple itineraries.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Don’t turn a good port day into a race."},
+        {"type": "paragraph", "text": "Cozumel is one of the Caribbean’s major cruise stops. The best cruise-day content should be practical: where ships dock, how taxis work, what fits in 4–6 hours, when to book through the ship, and how much buffer to keep."},
+        {"type": "cards", "title": "Three easy cruise-day plans", "cards": [
+          {"title": "Beach club day", "text": "Taxi to a west-side beach club, swim/snorkel, eat lunch, return with a large time buffer."},
+          {"title": "Snorkel + downtown", "text": "Morning boat tour, then tacos or shopping in San Miguel before returning to the pier."},
+          {"title": "Punta Sur adventure", "text": "Best as an organized tour or private driver day because it is farther south and takes more planning."}
+        ]},
+        {"type": "checklist", "title": "Cruise page must-have info", "items": ["Pier names and map links", "Taxi tips and estimated zones", "All-aboard buffer reminder", "Activity duration estimates", "Rainy-day alternatives", "Beach club reservation links", "Family and mobility notes", "What not to try in a short port window"]}
+      ]
+    },
+    {
+      "id": "getting-here",
+      "slug": "getting-here",
+      "title": "Getting Here & Around",
+      "navTitle": "Getting Here",
+      "category": "plan",
+      "summary": "Flights, ferry from Playa del Carmen, taxis, rental cars, scooters, bikes, and practical island transportation.",
+      "published": true,
+      "featured": false,
+      "showInNav": true,
+      "navOrder": 8,
+      "heroImage": "",
+      "seoTitle": "How to Get to Cozumel and Get Around",
+      "seoDescription": "Transportation guide for Cozumel: flights, ferry from Playa del Carmen, taxis, rental cars, scooters, bikes, cruise piers, and island routes.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Two common ways in: airport or ferry."},
+        {"type": "paragraph", "text": "Travelers either fly into Cozumel International Airport or arrive by passenger ferry from Playa del Carmen. Cruise visitors dock directly on the island. Once on the island, taxis, rental cars, Jeeps, scooters, bikes, boats, and guided tours cover most visitor needs."},
+        {"type": "cards", "title": "Transportation sections to build", "cards": [
+          {"title": "Ferry guide", "text": "Live/verified schedules, companies, ticket tips, motion-sickness notes, luggage, nearby Playa del Carmen transfer tips."},
+          {"title": "Taxi guide", "text": "Pier zones, airport pickup, downtown rides, Punta Sur pricing range, safety and cash tips."},
+          {"title": "Rental vehicles", "text": "Cars, Jeeps, scooters, bikes, insurance notes, east-coast driving cautions, parking."},
+          {"title": "Cruise piers", "text": "Punta Langosta, International Pier, Puerta Maya / terminal-area notes and walking-distance content."}
+        ]},
+        {"type": "callout", "title": "Real-world tip", "text": "Make transportation pages easy to update. Prices and schedules change constantly, so include a 'last verified' field in every listing."}
+      ]
+    },
+    {
+      "id": "itineraries",
+      "slug": "itineraries",
+      "title": "Itineraries",
+      "navTitle": "Itineraries",
+      "category": "plan",
+      "summary": "Ready-made plans for cruise visitors, families, couples, divers, food lovers, and week-long trips.",
+      "published": true,
+      "featured": false,
+      "showInNav": true,
+      "navOrder": 9,
+      "heroImage": "",
+      "seoTitle": "Cozumel Itineraries",
+      "seoDescription": "Cozumel itinerary ideas for one cruise day, 24 hours, family beach days, dive trips, couples, food lovers, and week-long stays.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Give visitors a decision, not just a list."},
+        {"type": "paragraph", "text": "The most useful destination sites take the stress out of planning. These itinerary templates can later become separate SEO pages with maps, budgets, timing, and booking links."},
+        {"type": "cards", "title": "Starter itineraries", "cards": [
+          {"title": "4-hour cruise window", "text": "Beach club or short snorkel tour. Do not stack too much."},
+          {"title": "Full cruise day", "text": "Snorkel in the morning, lunch in San Miguel, waterfront walk, return early."},
+          {"title": "3-day Cozumel trip", "text": "Reef day, Punta Sur/east coast day, culture + food day."},
+          {"title": "7-day slow stay", "text": "Mix dive/snorkel days with beach clubs, San Miguel food, ruins, rest days, and one flexible weather day."}
+        ]},
+        {"type": "checklist", "title": "Add filters later", "items": ["Cruise visitor", "With kids", "No rental car", "Budget", "Rainy day", "Food-focused", "Diver", "Non-swimmer", "Romantic", "Accessible"]}
+      ]
+    },
+    {
+      "id": "where-to-stay",
+      "slug": "where-to-stay",
+      "title": "Where to Stay",
+      "navTitle": "Stay",
+      "category": "stay",
+      "summary": "Hotel zones, downtown San Miguel, beach resorts, dive-focused stays, rentals, and who each area fits.",
+      "published": true,
+      "featured": false,
+      "showInNav": true,
+      "navOrder": 10,
+      "heroImage": "",
+      "seoTitle": "Where to Stay in Cozumel",
+      "seoDescription": "Choose where to stay in Cozumel: San Miguel, west coast resorts, dive hotels, beach clubs, rentals, family stays, and quiet escapes.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "The right base depends on the trip."},
+        {"type": "cards", "title": "Stay styles", "cards": [
+          {"title": "San Miguel", "text": "Best for walking to food, ferry access, lower-pressure evenings, and travelers who do not want to feel resort-locked."},
+          {"title": "West coast resorts", "text": "Best for water access, sunsets, beaches, dive operators, and a vacation bubble."},
+          {"title": "Dive-focused hotels", "text": "Best for travelers who care about boat pickup, gear rinse/storage, early mornings, and operator convenience."},
+          {"title": "Vacation rentals", "text": "Good for groups and longer stays, but the site should explain transportation, neighborhoods, and realistic expectations."}
+        ]},
+        {"type": "callout", "title": "Future monetization", "text": "Hotel pages are strong candidates for affiliate links, sponsored listings, and direct booking partnerships. Clearly label paid placement if used."}
+      ]
+    },
+    {
+      "id": "events",
+      "slug": "events",
+      "title": "Events & Seasons",
+      "navTitle": "Events",
+      "category": "culture",
+      "summary": "Carnival, Ironman, holidays, high season, rainy season, sargassum notes, and annual trip planning.",
+      "published": true,
+      "featured": false,
+      "showInNav": false,
+      "navOrder": 11,
+      "heroImage": "",
+      "seoTitle": "Cozumel Events and Best Time to Visit",
+      "seoDescription": "Cozumel events and seasonal guide: Carnival, holidays, Ironman, winter high season, rainy season, hurricane season, and trip planning notes.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Seasonal content should be updated every year."},
+        {"type": "paragraph", "text": "Cozumel can be visited year-round, but the site should make seasons practical: winter high season, spring breaks, summer heat, rainy season, hurricane season, sargassum monitoring, Carnival dates, and major sporting events."},
+        {"type": "cards", "title": "Season pages to add", "cards": [
+          {"title": "Best time to visit", "text": "Weather, crowds, prices, diving, beach days, and realistic tradeoffs."},
+          {"title": "Cozumel Carnival", "text": "Dates, parade map, where to stay, what to expect, photos, and family tips."},
+          {"title": "Rainy/hurricane season", "text": "Honest but calm guidance: travel insurance, flexible plans, weather apps, and backup activities."},
+          {"title": "Sargassum updates", "text": "Useful current-status page if maintained carefully with sources and beach-specific reports."}
+        ]}
+      ]
+    },
+    {
+      "id": "responsible-travel",
+      "slug": "responsible-travel",
+      "title": "Responsible Travel",
+      "navTitle": "Responsible Travel",
+      "category": "nature",
+      "summary": "Reef-safe behavior, wildlife respect, local businesses, waste, sunscreen rules, and visitor safety.",
+      "published": true,
+      "featured": false,
+      "showInNav": false,
+      "navOrder": 12,
+      "heroImage": "",
+      "seoTitle": "Responsible Travel in Cozumel",
+      "seoDescription": "How to visit Cozumel responsibly: reef rules, wildlife respect, sunscreen restrictions, local businesses, waste, and safety tips.",
+      "blocks": [
+        {"type": "heading", "level": 2, "text": "Protect the reason people came."},
+        {"type": "paragraph", "text": "The reef, beaches, mangroves, wildlife, and local culture are the island’s long-term asset. Make responsible behavior visible across the website: in reef pages, beach listings, tour listings, and itineraries."},
+        {"type": "checklist", "title": "Visitor basics", "items": ["Use authorized providers in protected areas", "Do not touch coral or marine life", "Do not feed wildlife", "Avoid anchoring on reefs", "Pack out trash and avoid single-use plastic when possible", "Support local restaurants and guides", "Check current travel advisories before leaving", "Use official taxis or reputable transportation"]}
+      ]
+    }
+  ],
+  "sources": [
+    {"label": "Visit Mexico - Cozumel", "url": "https://visitmexico.com/en/destino/2000/cozumel", "note": "Official destination overview used for attractions and positioning."},
+    {"label": "CONANP - Arrecifes de Cozumel", "url": "https://descubreanp.conanp.gob.mx/en/conanp/ANP?suri=4", "note": "Protected-area scope, hours, fees, recommendations, rules, and species."},
+    {"label": "INAH - San Gervasio", "url": "https://lugares.inah.gob.mx/en/node/5381", "note": "Archaeological site hours and visitor basics."},
+    {"label": "Punta Sur Cozumel Parks", "url": "https://cozumelparks.com/en/punta_sur/", "note": "Park description, hours, and admission draft reference."},
+    {"label": "UNESCO MAB - Isla Cozumel", "url": "https://www.unesco.org/en/mab/isla-cozumel", "note": "Biosphere reserve and ecological context."},
+    {"label": "U.S. State Department - Mexico Advisory", "url": "https://travel.state.gov/en/international-travel/travel-advisories/mexico.html", "note": "Travel safety status; should be linked, not paraphrased as permanent advice."},
+    {"label": "Winjet Schedules", "url": "https://winjet.mx/en/schedules/", "note": "Ferry schedule reference; verify live before publishing."},
+    {"label": "This Is Cozumel - Tourist Info", "url": "https://thisiscozumel.com/tourist-info", "note": "Local categories useful for site architecture inspiration."}
+  ]
+}

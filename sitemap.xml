@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/#/home</loc></url>
+  <url><loc>https://example.com/#/things-to-do</loc></url>
+  <url><loc>https://example.com/#/reefs-diving</loc></url>
+  <url><loc>https://example.com/#/beaches-parks</loc></url>
+  <url><loc>https://example.com/#/mayan-culture</loc></url>
+  <url><loc>https://example.com/#/food-drink</loc></url>
+  <url><loc>https://example.com/#/cruise-day</loc></url>
+  <url><loc>https://example.com/#/getting-here</loc></url>
+  <url><loc>https://example.com/#/itineraries</loc></url>
+  <url><loc>https://example.com/#/where-to-stay</loc></url>
+</urlset>
